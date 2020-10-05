@@ -5,3 +5,7 @@
 이후 진단 문항에 응답한 뒤 제출하고, 결과가 **정상**일 경우 등교가 가능하고, **유증상**일 경우에는 학교 측을 통해 등교가 제한됩니다.
 
 제출 시간이 기록되는데, [당일 오전 시간 이후가 아니라면(새벽 등) 해당일로 기록이 되지 않는다고 하니](http://www.topstarnews.net/news/articleView.html?idxno=831921) 유의해야 합니다.
+
+## POST https://goehcs.eduro.go.kr/v2/findUser
+## POST https://goehcs.eduro.go.kr/v2/selectUserGroup
+## POST https://goehcs.eduro.go.kr/registerServey
